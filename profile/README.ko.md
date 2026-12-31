@@ -31,6 +31,7 @@
 | [**findr**](https://github.com/quantumaikr/findr/blob/main/README.ko.md) | 기억나는 내용으로 파일과 사진 찾기 | 오픈소스, [내려받기](https://github.com/quantumaikr/findr/releases/latest) |
 | [**QuantumAI BIM**](https://github.com/quantumaikr/quantumai-bim-overview/blob/main/README.ko.md) | 건물 모델에 대한 질문에 답하고 숫자의 근거 요소를 표시 | 작동하는 시제품 |
 | [**QuantumAI Civil**](https://github.com/quantumaikr/quantumai-civil-overview/blob/main/README.ko.md) | 손글씨 야장을 점검 도면과 손상물량표로 정리 | 개발 중 |
+| **IssueWatch** | 공개된 뉴스와 소셜 게시물을 근거를 추적할 수 있는 일일 보고서로 정리 | 개발 중 |
 | [**JIDO**](https://github.com/quantumaikr/jido-overview/blob/main/README.ko.md) | 한국 기관과 업체의 공식 웹사이트를 근거와 함께 찾기 | 연구, 일시 중단 |
 
 ## 지금까지 측정한 것
@@ -70,7 +71,7 @@
 
 - [**AI Lab**](https://github.com/ailab-kr/.github/blob/main/profile/README.ko.md)은 별개의 연구소이자 연구 협력 기관입니다. QuantumAI는 AI Lab의 추론 엔진 [Hexa](https://github.com/ailab-kr/hexa)와 평가 연구를 활용합니다.
 - [**H3Lab**](https://h3lab.kr/)은 업무 현장에서 로컬 AI를 실행하는 AI PC를 제공합니다.
-- **공동 연구:** QuantumAI BIM은 [(주)렉터스](https://lectus.kr/), QuantumAI Civil은 서강이엔씨와 함께 연구합니다.
+- **공동 연구:** QuantumAI BIM은 [(주)렉터스](https://lectus.kr/), QuantumAI Civil은 서강이엔씨, IssueWatch는 [(주)비이오케이](http://www.beok.co.kr/)와 함께 연구합니다.
 
 ## 문의
 
