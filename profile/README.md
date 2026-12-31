@@ -31,7 +31,6 @@ Office files, building models and inspection drawings often cannot leave the com
 | [**findr**](https://github.com/quantumaikr/findr) | Finds files and photos from what you remember about them | Open source, [download](https://github.com/quantumaikr/findr/releases/latest) |
 | [**QuantumAI BIM**](https://github.com/quantumaikr/quantumai-bim-overview) | Answers questions about building models and points to the elements behind each number | Working prototype |
 | [**QuantumAI Civil**](https://github.com/quantumaikr/quantumai-civil-overview) | Turns handwritten site notes into inspection drawings and quantity tables | In development |
-| **IssueWatch** | Turns public news and social posts into a daily report whose numbers can be traced | In development |
 | [**JIDO**](https://github.com/quantumaikr/jido-overview) | Finds the official website of a Korean organisation, with evidence | Research, paused |
 
 ## What we have measured
@@ -71,7 +70,7 @@ We started with ever larger models. We now use that experience to make smaller o
 
 - [**AI Lab**](https://github.com/ailab-kr) is an independent research institute and our research partner. QuantumAI uses its inference engine [Hexa](https://github.com/ailab-kr/hexa) and its evaluation work.
 - [**H3Lab**](https://h3lab.kr/) provides AI PCs for running local AI at work.
-- **Joint research:** [LECTUS](https://lectus.kr/) on QuantumAI BIM, 서강이엔씨 (Seogang ENC) on QuantumAI Civil, and [BeOK](http://www.beok.co.kr/) on IssueWatch.
+- **Joint research:** [LECTUS](https://lectus.kr/) on QuantumAI BIM and 서강이엔씨 (Seogang ENC) on QuantumAI Civil.
 
 ## Contact
 
