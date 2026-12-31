@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/quantumaikr/quant.cpp"><img alt="GitHub stars of quant.cpp" src="https://img.shields.io/github/stars/quantumaikr/quant.cpp?style=flat&label=quant.cpp&color=2f5bd8"></a>
   <a href="https://github.com/quantumaikr/KoreanLM"><img alt="GitHub stars of KoreanLM" src="https://img.shields.io/github/stars/quantumaikr/KoreanLM?style=flat&label=KoreanLM&color=2f5bd8"></a>
+  <a href="https://huggingface.co/quantumaikr"><img alt="Hugging Face 모델 57개" src="https://img.shields.io/badge/Hugging%20Face-57%20models-ffb000"></a>
 </p>
 
 **(주)퀀텀아이(QuantumAI Inc.)는 내 PC에서 일하고, 결과의 근거를 보여 주는 AI를 만듭니다.**
@@ -42,6 +43,21 @@
 | **QuantumAI Civil** | 물량표 254행 모두 대조, 차이 2건 발견 | 교량 2개의 완성 도면 · [자세히](https://github.com/quantumaikr/quantumai-civil-overview/blob/main/README.ko.md#측정-결과) |
 
 좋은 결과 옆에 조건과 약한 결과를 함께 적습니다. 조건 없는 숫자로는 결정을 내릴 수 없기 때문입니다.
+
+## 2023년부터 공개한 모델
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quantumaikr/.github/main/profile/assets/timeline-ko-dark.svg">
+    <img src="https://raw.githubusercontent.com/quantumaikr/.github/main/profile/assets/timeline-ko-light.svg" alt="2023년 5월 KoreanLM부터 Llama 2 70B, Falcon 180B, Gemma 7B, QDing, quant.cpp를 거쳐 2026년 12월 QuantumAI까지의 연표." width="100%">
+  </picture>
+</p>
+
+- [Hugging Face](https://huggingface.co/quantumaikr)에 **모델 저장소 57개**를 공개했고, 2023년 5월부터 **866,828회** 다운로드됐습니다.
+- 2023년 8월 17일 Open LLM Leaderboard에서 Llama 2 70B 미세조정 모델이 **772개 모델 중 10위**였습니다 ([보관된 기록](https://github.com/dsdanielpark/open-llm-leaderboard-report/blob/main/assets/20230817/20230817.csv)).
+- **최대 1,800억 파라미터:** 2023년 9월 Falcon 180B를 미세조정한 세 모델을 공개했습니다.
+
+점점 더 큰 모델로 시작했고, 지금은 그 경험으로 작은 모델이 PC에서 실제 업무를 끝내게 합니다. 이 숫자들이 무엇을 뜻하고 무엇을 뜻하지 않는지는 [전체 이력](https://github.com/quantumaikr/.github/blob/main/profile/HISTORY.ko.md)에 적었습니다.
 
 ## 오픈소스
 

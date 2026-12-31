@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/quantumaikr/quant.cpp"><img alt="GitHub stars of quant.cpp" src="https://img.shields.io/github/stars/quantumaikr/quant.cpp?style=flat&label=quant.cpp&color=2f5bd8"></a>
   <a href="https://github.com/quantumaikr/KoreanLM"><img alt="GitHub stars of KoreanLM" src="https://img.shields.io/github/stars/quantumaikr/KoreanLM?style=flat&label=KoreanLM&color=2f5bd8"></a>
+  <a href="https://huggingface.co/quantumaikr"><img alt="57 models on Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-57%20models-ffb000"></a>
 </p>
 
 **QuantumAI Inc. ((주)퀀텀아이) builds AI that works on your own PC and shows the evidence for its results.**
@@ -42,6 +43,21 @@ Office files, building models and inspection drawings often cannot leave the com
 | **QuantumAI Civil** | 254 of 254 table rows matched, 2 differences found | Finished drawings of two bridges · [details](https://github.com/quantumaikr/quantumai-civil-overview#results) |
 
 We publish the conditions and the weak results next to the good ones, because a number without them cannot be used to make a decision.
+
+## Open models since 2023
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quantumaikr/.github/main/profile/assets/timeline-en-dark.svg">
+    <img src="https://raw.githubusercontent.com/quantumaikr/.github/main/profile/assets/timeline-en-light.svg" alt="Timeline from KoreanLM in May 2023 through Llama 2 70B, Falcon 180B, Gemma 7B, QDing and quant.cpp to QuantumAI in December 2026." width="100%">
+  </picture>
+</p>
+
+- **57 model repositories** on [Hugging Face](https://huggingface.co/quantumaikr), downloaded **866,828 times** since May 2023.
+- **10th of 772 models** on the Open LLM Leaderboard of 17 August 2023, with a fine-tuned Llama 2 70B ([archived record](https://github.com/dsdanielpark/open-llm-leaderboard-report/blob/main/assets/20230817/20230817.csv)).
+- **Up to 180 billion parameters:** three fine-tuned versions of Falcon 180B in September 2023.
+
+We started with ever larger models. We now use that experience to make smaller ones finish real work on a PC. [Read the full history](https://github.com/quantumaikr/.github/blob/main/profile/HISTORY.md), including what these numbers do and do not show.
 
 ## Open source
 
